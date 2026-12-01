@@ -1,0 +1,6 @@
+title: "Awesome Design Systems: Best Public Examples and How to Build One (2027 Guide)"
+description: "The best public design systems to study (Material 3, Carbon, Primer, GOV.UK, Fluent, Spectrum and more) plus a practical playbook for building your own: design tokens, Figma libraries, components, docs, testing and governance."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
